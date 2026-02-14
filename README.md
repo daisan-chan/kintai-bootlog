@@ -12,6 +12,12 @@ Windows の `System` イベントログから、指定月の日別「起動/終�
 - `DESIGN.md`: 詳細設計
 
 ## 実行例
+実行ポリシー回避と実行を1行で行う（Windows向けワンライナー）
+
+```powershell
+Set-ExecutionPolicy -Scope Process Bypass; .\Export-BootLog.ps1
+```
+
 当月を出力（既定: クリップボードへコピーあり）
 
 ```powershell
